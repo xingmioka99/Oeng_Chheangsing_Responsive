@@ -1,0 +1,23 @@
+body{
+    padding: 1rem;
+}
+.card{
+    color: rgb(255, 255, 255);
+    background-color: black;
+    margin: 10px;
+    height: 6rem;
+    padding: 1rem;
+    font-size: 20px;
+}
+.cards{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1rem;
+}
+@media (min-width: 600px){
+    .cards{ grid-template-columns: repeat(2, 1fr);}
+}
+@media (min-width: 1023){
+    .cards{grid-template-columns: repeat(3, 1fr);}
+}
